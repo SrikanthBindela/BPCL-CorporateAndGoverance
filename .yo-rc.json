@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.22.0",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "bpcl-corporate-and-goverance",
+    "libraryId": "648a72aa-4d60-4d1e-b2fa-e8b3129c2272",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "bpcl-corporate-and-goverance",
+    "solutionShortDescription": "bpcl-corporate-and-goverance description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

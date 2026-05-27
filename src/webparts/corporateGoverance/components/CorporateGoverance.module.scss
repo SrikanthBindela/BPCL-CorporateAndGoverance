@@ -1,0 +1,395 @@
+        @import "~@fluentui/react/dist/sass/References.scss";
+         :global(#workbenchPageContent),
+         :global(.CanvasZone),
+         :global(.ControlZone),
+         :global(.CanvasSection),
+         :global(.Canvas),
+         :global(.CanvasZoneSectionContainer) {
+            max-width: 100% !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            width: 100% !important;
+            background: #fff !important;
+            font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        }
+        
+         :global(body) {
+            font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        }
+        
+         :global {
+            --bs-font-sans-serif: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        }
+        /***** Section 1 *****/
+        
+        .section1 {
+            background: linear-gradient(135deg, #0d6efd, #488beecf, #98d6d8);
+            padding: 2rem 3rem;
+        }
+        
+        .prevBtn1,
+        .nextBtn1,
+        .prevBtn2,
+        .nextBtn2 {
+            background: #fff;
+            border: none;
+            font-size: 20px;
+            cursor: pointer;
+            color: #0052cc;
+            border-radius: 50px;
+            margin: 0 5px;
+        }
+        
+        .prevBtn1:hover,
+        .nextBtn1:hover,
+        .prevBtn2:hover,
+        .nextBtn2:hover {
+            color: #0052cc;
+        }
+        
+        .cardImage {
+            width: 100%;
+            /* fill width completely */
+            height: 100%;
+            /* fill height */
+            object-fit: cover;
+            /* crop top/bottom slightly to fill width */
+            object-position: center;
+        }
+        
+        .imageWrapper {
+            width: 100%;
+            height: 200px;
+            overflow: hidden;
+            position: relative;
+            border-radius: 4px 4px 0 0;
+            background: #f0f0f0;
+        }
+        
+        .sliderRow {
+            display: flex;
+            align-items: center;
+            width: 100%;
+        }
+        /* Card content */
+        
+        .cardContent {
+            padding: 1rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            flex: 1;
+            span {
+                font-size: 12px;
+                color: #6c757d;
+            }
+        }
+        
+        .cardTitle {
+            font-size: 15px;
+            font-weight: 500;
+            color: #434343;
+            margin-top: 10px;
+            display: -webkit-box;
+            -webkit-box-orient: vertical;
+            -webkit-line-clamp: 2;
+            /* show only 2 lines */
+            line-clamp: 2;
+            overflow: hidden;
+            line-height: 1.4;
+            max-height: calc(1.4em * 2);
+        }
+        /* Card styling */
+        
+        .card {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            width: 100%;
+            height: 100%;
+            border-radius: 4px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        /***** Section 1 End *****/
+        /***** Section 2 *****/
+        
+        .section2 {
+            padding: 30px;
+            background: linear-gradient(135deg, #2193b0, #6dd5ed);
+        }
+        
+        .cardSwiperslider {
+            padding: 30px !important;
+            height: 210px !important;
+        }
+        
+        .sidebarNav {
+             :global(.nav-pills .nav-link) {
+                color: #fff;
+                border-radius: 0;
+                border-bottom: 1px solid transparent;
+                font-size: 16px;
+                display: inline-block;
+                padding-left: 0;
+                padding-right: 0;
+            }
+             :global(.nav-pills .nav-link:hover) {
+                color: #fff;
+                background-color: transparent;
+                border-bottom: 1px solid #fff;
+            }
+             :global(.nav-pills .nav-link.active) {
+                background-color: transparent !important;
+                color: #fff !important;
+                border-bottom: 1px solid #fff;
+            }
+        }
+        /***** End  Section 2 *****/
+        /***** Section 3 *****/
+        
+        .section3 {
+            background: #fff;
+            padding: 2rem;
+        }
+        
+        .customPills {
+             :global(.nav-item) {
+                margin-right: 12px;
+            }
+        }
+        
+        .customPills {
+             :global(.nav-link) {
+                color: #000;
+                font-size: 14px;
+                padding: 8px 16px;
+                border-radius: 6px;
+            }
+             :global(.nav-link:hover) {
+                background-color: #e0e0e0;
+                color: #000;
+            }
+             :global(.nav-link.active) {
+                background-color: #013396 !important;
+                color: #ffffff;
+                font-weight: 600;
+            }
+        }
+        
+        .policyTitle {
+            word-wrap: break-word;
+            overflow-wrap: anywhere;
+            line-height: 1.2;
+            font-size: 1rem;
+            text-align: left;
+            @media (max-width: 1200px) {
+                font-size: 0.95rem;
+            }
+            @media (max-width: 992px) {
+                font-size: 0.9rem;
+            }
+            @media (max-width: 768px) {
+                font-size: 0.85rem;
+            }
+            @media (max-width: 576px) {
+                font-size: 0.8rem;
+            }
+        }
+        /***** End Section 3 *****/
+        /***** BU & Entity Section  *****/
+        
+        .section4 {
+            padding: 50px 30px;
+            background: linear-gradient(135deg, #1a2980, #3a6073);
+        }
+        
+        .policyCard {
+            background: #f3f2f2 !important;
+            border-radius: 12px !important;
+            position: relative;
+            overflow: visible;
+            z-index: 1;
+            cursor: pointer;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+            border: none !important;
+        }
+        
+        .cardInner {
+            position: relative;
+            overflow: visible;
+        }
+        
+        .hoverContent {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            right: 0;
+            background: #fff;
+            border-radius: 0 0 10px 10px;
+            padding: 12px;
+            opacity: 0;
+            transform: translateY(-12px) scaleY(0.95);
+            transform-origin: top;
+            transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 0.25s ease;
+            pointer-events: none;
+            z-index: 10000;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            border: 1px solid #f3f2f2;
+            max-height: 250px;
+            overflow-y: auto;
+            overflow-x: hidden;
+ 
+        }
+        /* ===== OPEN STATE ===== */
+        
+        .policyCard:hover .hoverContent,
+        .hoverContent:hover {
+            opacity: 1;
+            transform: translateY(0) scaleY(1);
+            pointer-events: auto;
+        }
+        
+        .businessUnit,
+        .businessUnit .card-body,
+        .row {
+            overflow: visible !important;
+        }
+        
+        .colFix {
+            display: flex;
+            align-items: flex-start;
+        }
+        
+        .tag {
+            display: inline-block;
+            border: 1px solid #f3f2f2;
+            color: #333;
+            padding: 0.3rem 0.6rem;
+            border-radius: 12px;
+            font-size: 0.85rem;
+            text-decoration: none;
+            white-space: nowrap;
+            transition: background-color 0.2s;
+        }
+        
+        .tag:hover {
+            background-color: #0052cc;
+            color: #fff;
+        }
+        
+        .policyCard:hover {
+            z-index: 9999;
+            transform: translateY(-4px);
+            border-radius: 10px 10px 0 0 !important;
+        }
+        /* Show hover content for hovered card */
+        
+        // .policyCard:hover .cardInner>.hoverContent {
+        //     max-height: 1000px;
+        //     /* large enough to show all links */
+        //     opacity: 1;
+        //     padding: 1rem;
+        // }
+        /***** End Section *****/
+        
+        .customPagination {
+             :global {
+                .page-item.active .page-link {
+                    background-color: #e6f0f8 !important;
+                    border-color: #dee2e6 !important;
+                    color: #000 !important;
+                }
+                .page-link {
+                    color: #000 !important;
+                    background-color: #fff !important;
+                }
+                .page-link:hover {
+                    color: #000 !important;
+                    background-color: #e6f0f8 !important;
+                }
+                .page-link:focus {
+                    box-shadow: none !important;
+                }
+                .page-item.disabled .page-link {
+                    color: #0072b0 !important;
+                }
+            }
+        }
+        
+        .entriesInfo {
+            font-size: 12px;
+            color: #4b5563;
+        }
+        
+        .businessUnit,
+        .entity {
+            border: none !important;
+            background: none !important;
+        }
+        
+        .cardFooter {
+            border-bottom-left-radius: 16px !important;
+            border-bottom-right-radius: 16px !important;
+            background: #edf4fe !important;
+            border-top: none !important;
+        }
+        
+        .tableCardHeader {
+            border-top-left-radius: 16px !important;
+            border-top-right-radius: 16px !important;
+            background: #edf4fe !important;
+            border-bottom: none !important;
+        }
+        
+        .section5 {
+            padding: 2rem 3rem;
+            background: linear-gradient(100deg, #6247d4, #2a7cfa);
+            // linear-gradient(135deg, #1565c0, #0083b0);
+        }
+        
+        .buTitle {
+            color: #fff !important;
+            font-size: 20px;
+            font-weight: 600;
+        }
+        /***** End Bu & Entity  *****/
+        
+        .sliderRow {
+            display: flex;
+            align-items: center;
+            width: 100%;
+             :global(.swiper) {
+                flex: 1;
+                min-width: 0; // fixes 1-card shrinking
+                margin-right: 10px;
+            }
+        }
+        
+        .mainTitle {
+            font-size: clamp(18px, 2.5vw, 26px);
+        }
+        /***** scroll bar *****/
+.hoverContent::-webkit-scrollbar {
+  width: 6px;
+}
+ 
+.hoverContent::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 10px;
+}
+ 
+.hoverContent::-webkit-scrollbar-track {
+  background: transparent;
+}
+/***** End scroll bar *****/
+
+#CommentsWrapper {
+    display: none !important;
+}

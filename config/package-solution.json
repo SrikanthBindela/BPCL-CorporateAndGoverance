@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "bpcl-corporate-and-goverance-client-side-solution",
+    "id": "648a72aa-4d60-4d1e-b2fa-e8b3129c2272",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "bpcl-corporate-and-goverance description"
+      },
+      "longDescription": {
+        "default": "bpcl-corporate-and-goverance description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "bpcl-corporate-and-goverance Feature",
+        "description": "The feature that activates elements of the bpcl-corporate-and-goverance solution.",
+        "id": "0cfa44cb-ad4a-4f37-a578-df282f997b68",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/bpcl-corporate-and-goverance.sppkg"
+  }
+}

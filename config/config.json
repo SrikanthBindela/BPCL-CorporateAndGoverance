@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "corporate-goverance-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/corporateGoverance/CorporateGoveranceWebPart.js",
+          "manifest": "./src/webparts/corporateGoverance/CorporateGoveranceWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "CorporateGoveranceWebPartStrings": "lib/webparts/corporateGoverance/loc/{locale}.js"
+  }
+}
